@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100;
+}
+
+.gradient-border {
+  position: relative;
+  border-radius: 1.5rem;
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(76, 100, 255, 0.9), rgba(56, 75, 230, 0.45), rgba(255, 0, 128, 0.45));
+}
+
+.gradient-border::before {
+  content: "";
+  position: absolute;
+  inset: 1px;
+  border-radius: 1.45rem;
+  background: rgb(8, 15, 38);
+  z-index: 0;
+}
+
+.gradient-border > * {
+  position: relative;
+  z-index: 1;
+}
+
+.prose-invert h1,
+.prose-invert h2,
+.prose-invert h3 {
+  @apply text-slate-50;
+}
+
+::selection {
+  background-color: rgba(76, 100, 255, 0.3);
+}
